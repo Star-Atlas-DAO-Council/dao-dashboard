@@ -1,13 +1,13 @@
 {
  "latest": {
-  "at": "2026-11-30T21:03:55.000Z",
+  "at": "2026-11-30T21:31:49.000Z",
   "accounts": 7600,
   "running": 4996,
   "expired": 2594,
   "empty": 10,
   "polisRunning": 121711604,
   "polisExpired": 10208029,
-  "pvp": 752593633,
+  "pvp": 752580712,
   "pvpWeightedDaysLeft": 1489,
   "multiplier": 10,
   "maxLockDays": 1825
@@ -274,14 +274,14 @@
    "maxLockDays": 1825
   },
   "2026-11-30": {
-   "at": "2026-11-30T21:03:55.000Z",
+   "at": "2026-11-30T21:31:49.000Z",
    "accounts": 7600,
    "running": 4996,
    "expired": 2594,
    "empty": 10,
    "polisRunning": 121711604,
    "polisExpired": 10208029,
-   "pvp": 752593633,
+   "pvp": 752580712,
    "pvpWeightedDaysLeft": 1489,
    "multiplier": 10,
    "maxLockDays": 1825
