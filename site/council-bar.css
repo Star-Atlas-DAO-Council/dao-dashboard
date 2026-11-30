@@ -32,3 +32,15 @@ a.cb__pillar:hover, a.cb__pillar:focus-visible { color: #fff; border-color: #2fd
   .cb__full { display: none; }
   .cb__short { display: inline; }
 }
+
+/* Council footer shared with the home page and the Codex. */
+.cb-foot {
+  border-top: 1px solid rgba(255, 255, 255, 0.07);
+  background: #0b1020;
+  padding: 28px 16px 36px;
+  display: flex; flex-direction: column; align-items: center; gap: 12px;
+  text-align: center; font-family: Inter, -apple-system, "Segoe UI", sans-serif;
+}
+.cb-foot img { height: 34px; width: auto; display: block; opacity: 0.9; }
+.cb-foot a:hover img { opacity: 1; }
+.cb-foot p { margin: 0; font-size: 13px; font-weight: 400; line-height: 1.5; color: rgba(255, 255, 255, 0.7); }
