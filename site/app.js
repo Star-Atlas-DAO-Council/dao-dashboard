@@ -2,7 +2,7 @@
 (() => {
   "use strict";
 
-  const KB_URL = "https://star-atlas-dao.gitbook.io/knowledge-base";
+  const KB_URL = "/dao-codex/";
 
   // ---------- helpers ----------
   const $ = (s, r = document) => r.querySelector(s);
@@ -1431,7 +1431,7 @@
 
     return `
     <section class="sec">
-      ${head("Council", `<span class="src">Council sheet + Governance API · <a href="${KB_URL}" target="_blank" rel="noopener">How the DAO and Council work: DAO Knowledge Base ↗</a></span>`)}
+      ${head("Council", `<span class="src">Council sheet + Governance API · <a href="${KB_URL}" target="_blank" rel="noopener">How the DAO and Council work: DAO Codex ↗</a></span>`)}
       ${membersBlocks()}
     </section>
     ${membersEditor()}
@@ -1566,7 +1566,7 @@
 
     return `
     <section class="sec">
-      ${head("Governance", `<span class="src">Governance API · <a href="${KB_URL}" target="_blank" rel="noopener">How the DAO and Council work: DAO Knowledge Base ↗</a></span>`)}
+      ${head("Governance", `<span class="src">Governance API · <a href="${KB_URL}" target="_blank" rel="noopener">How the DAO and Council work: DAO Codex ↗</a></span>`)}
       <div class="kpis">
         ${kpi("PIPs voted", String(voted.length), "", `${voted.filter((p) => p.outcome === "passed").length} passed · ${voted.filter((p) => p.outcome === "failed").length} failed`)}
         ${kpi("Pass rate", voted.length ? num((voted.filter((p) => p.outcome === "passed").length / voted.length) * 100, 0) + "%" : "—", "")}
@@ -2327,7 +2327,7 @@
     $("#foot").innerHTML = `
       <p>This dashboard is a third-party created service, funded through the Star Atlas DAO Ecosystem Fund and maintained by the DAO Council.</p>
       <p>Built from public sources: the Council's <a href="${esc(D.sources.sheet)}" target="_blank" rel="noopener">PIP tracker sheet</a>, the Star Atlas governance API, and Solana mainnet.</p>
-      <p>New to the DAO? The <a href="${KB_URL}" target="_blank" rel="noopener">Star Atlas DAO Knowledge Base</a> explains governance, PIPs, the Council, and the treasury.</p>
+      <p>New to the DAO? The <a href="${KB_URL}">DAO Codex</a> explains governance, PIPs, the Council, and the treasury.</p>
       <p id="foot-prices">Loading live prices from the Jupiter Price API...</p>`;
     if (D.testNotice) { $("#notice").hidden = false; $("#notice").innerHTML = `<div class="note">${esc(D.testNotice)}</div>`; }
     ED?.init(D.editing);
