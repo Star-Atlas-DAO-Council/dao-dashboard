@@ -2927,6 +2927,14 @@
    "track": true,
    "note": "",
    "since": "2025-03-31"
+  },
+  {
+   "wallet": "AUTHSpZXYptT5aj3iDw1PCEAZQHgAGjHWc9KbiWdBwFH",
+   "name": "SAGE (DAO crafting fees)",
+   "label": "SAGE",
+   "track": true,
+   "note": "",
+   "since": ""
   }
  ],
  "minutes": [],
@@ -3229,5 +3237,5 @@
    "name": "Fund refills"
   }
  },
- "fetchedAt": "2026-11-30T13:44:07.124Z"
+ "fetchedAt": "2026-11-30T16:29:39.969Z"
 }
