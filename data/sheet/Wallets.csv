@@ -2,4 +2,5 @@ Wallet,Name,Payout label,Track balance,Note,Since
 2kVfGpfYkWBxqKKB8vFFDKZH6qwZExLYvCpNpUEhRbFd,Triad,PIP-32,TRUE,SPS,2026-10-09
 9q3ZZnezQyVXvBKYkKwjxpvVVPp7CFY9VYbaW5gBhX7Y,Iris Bounty - The Feast,PIP-12,TRUE,,PIP-12
 CFJSuXoL5Tcj5xMY2UFHyNsxzTTKTj32AWE3ZirTRf7c,Dao Casters,PIP-20,TRUE,,2025-03-31
-AUTHSpZXYptT5aj3iDw1PCEAZQHgAGjHWc9KbiWdBwFH,SAGE (DAO crafting fees),SAGE,TRUE,,
+AUTHSpZXYptT5aj3iDw1PCEAZQHgAGjHWc9KbiWdBwFH,SAGE (DAO crafting fees),SAGE,FALSE,,
+NPCxfjPxh6pvRJbGbWZjxfkqWfGBvKkqPbtiJar3mom,Marketplace Sales (DAO share),Asset Sales,FALSE,,
