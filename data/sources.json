@@ -2911,6 +2911,22 @@
    "track": true,
    "note": "SPS",
    "since": "2026-10-09"
+  },
+  {
+   "wallet": "9q3ZZnezQyVXvBKYkKwjxpvVVPp7CFY9VYbaW5gBhX7Y",
+   "name": "Iris Bounty - The Feast",
+   "label": "",
+   "track": true,
+   "note": "",
+   "since": ""
+  },
+  {
+   "wallet": "CFJSuXoL5Tcj5xMY2UFHyNsxzTTKTj32AWE3ZirTRf7c",
+   "name": "Dao Casters",
+   "label": "PIP-20",
+   "track": true,
+   "note": "",
+   "since": "2025-03-31"
   }
  ],
  "minutes": [],
@@ -3213,5 +3229,5 @@
    "name": "Fund refills"
   }
  },
- "fetchedAt": "2026-11-30T03:54:45.455Z"
+ "fetchedAt": "2026-11-30T04:04:41.674Z"
 }
