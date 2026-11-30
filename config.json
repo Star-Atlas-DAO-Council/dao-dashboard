@@ -69,7 +69,7 @@
   "editing": {
     "_note": "Two-way editing between the dashboard and the sheet. Off while googleClientId is empty. The client ID is public by design (it identifies the app, it grants nothing); access is decided by each editor's own permissions on the sheet.",
     "enabled": true,
-    "googleClientId": "592316417560-nljjo7od7bnutqddtj4kugk21kk4gnjp.apps.googleusercontent.com",
+    "googleClientId": "892061643983-4icrb37oq7dhidvdo2qcjndkqc41uig1.apps.googleusercontent.com",
     "documents": {
       "_note": "PDF documents on payouts (invoices, receipts). Only the owner account can upload; the files go into a folder of that name in its Google Drive and stay private there. Empty owner = no uploads.",
       "owner": "staratlasdaocouncil@gmail.com",
