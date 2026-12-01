@@ -843,7 +843,48 @@
      "POLIS": 0
     }
    }
+  },
+  "2026-12-01": {
+   "at": 1796159364,
+   "treasury": {
+    "SOL": 0.315155307,
+    "ATLAS": 841320184.8372282,
+    "USDC": 210259.170611,
+    "POLIS": 1.23550999
+   },
+   "fund": {
+    "SOL": 0.021002002,
+    "ATLAS": 272854680,
+    "USDC": 0,
+    "POLIS": 0
+   },
+   "oldTreasury": {
+    "SOL": 0,
+    "ATLAS": 0,
+    "USDC": 0,
+    "POLIS": 0
+   },
+   "tracked": {
+    "2kVfGpfYkWBxqKKB8vFFDKZH6qwZExLYvCpNpUEhRbFd": {
+     "SOL": 0.001,
+     "ATLAS": 3394098,
+     "USDC": 0,
+     "POLIS": 0
+    },
+    "9q3ZZnezQyVXvBKYkKwjxpvVVPp7CFY9VYbaW5gBhX7Y": {
+     "SOL": 0.001000002,
+     "ATLAS": 430162,
+     "USDC": 0,
+     "POLIS": 0
+    },
+    "CFJSuXoL5Tcj5xMY2UFHyNsxzTTKTj32AWE3ZirTRf7c": {
+     "SOL": 0.001,
+     "ATLAS": 0,
+     "USDC": 0,
+     "POLIS": 0
+    }
+   }
   }
  },
- "updatedAt": "2026-11-30T21:31:49.485Z"
+ "updatedAt": "2026-12-01T21:09:24.249Z"
 }
