@@ -6202,7 +6202,7 @@
    }
   },
   "CmAkKooS4MB9n5yQvSei2pXoq4Enwz6XdzUPDgGMgQPi": {
-   "cursor": "1e4eYeKY4BSPFaafFtDxLbcC1yqQ3BqfqzEMavAepxjSt3BqgH2K1uuwAgHPFLLG9uv1ENA4Nn3z1DuebmqmLgd",
+   "cursor": "4cedcWktxZJZgSR81eRiYPHkjn7hJX8YafposNporzewFrPqzqcAfR3wfZUKA2hxYW6P8wADmiN4FUqaVfXXS8gp",
    "days": {
     "2026-02-18": {
      "tx": 1,
@@ -6291,6 +6291,14 @@
      "other": 0,
      "proposals": 2,
      "approvals": 6
+    },
+    "2026-12-02": {
+     "tx": 5,
+     "transfer": 1,
+     "members": 0,
+     "other": 0,
+     "proposals": 1,
+     "approvals": 3
     }
    },
    "txs": {
@@ -6661,6 +6669,55 @@
       "RemoveMember"
      ],
      "kind": "execute:members"
+    },
+    "2F5XENeAJ3xneWLdtVi8VL2HjDpVYhAQBKAsyK8WWYMQPfeJS27EaRjeznHMkk76PUZyDLL4pb6npjZhmTGyepw": {
+     "t": 1796197187,
+     "signer": "BgFXhmuZ8AJnszn3GovZhvz2jsHxoth74UKviZqPmNSn",
+     "ins": [
+      "CreateTransaction",
+      "AddInstruction",
+      "ActivateTransaction",
+      "ApproveTransaction",
+      "TrackMeta"
+     ],
+     "moved": true,
+     "kind": "propose"
+    },
+    "DzeuBiw754QP4pmQynvhFdgeGm1Lbq9Y645FFnM17c5g5EREe2tZ7o76TfB7YQecytWdUuBnoCML2Qh6MGSfFWb": {
+     "t": 1796197190,
+     "signer": "BgFXhmuZ8AJnszn3GovZhvz2jsHxoth74UKviZqPmNSn",
+     "ins": [
+      "TrackMeta"
+     ],
+     "moved": true,
+     "kind": "meta"
+    },
+    "4bzZ8sXYbb1ZVGqgK4eeDhmPPp8RSH54yb5HFTUrLFmmi4ksp9iF8DwrhfpQn7uwHirUzR9T2DdHxH42NcFKoHiu": {
+     "t": 1796215531,
+     "signer": "DeUw5pkDahPP9f8fYik69Tyr6do9Sm7YqySTmca4jkqA",
+     "ins": [
+      "ApproveTransaction"
+     ],
+     "moved": true,
+     "kind": "approve"
+    },
+    "2MntxTxxoXHeWAiUqRgWAMbyHAtHRCzZJaLVzXrNVPBGdT4HiD8iBuvdfngAPaWDiXBR3F252hfo2ginKTCcsmx1": {
+     "t": 1796223447,
+     "signer": "G6kqzJbkvP8eKRR5WfwPbb9UxdCxPMGhsgAfbhJtjCWM",
+     "ins": [
+      "ApproveTransaction"
+     ],
+     "moved": true,
+     "kind": "approve"
+    },
+    "4cedcWktxZJZgSR81eRiYPHkjn7hJX8YafposNporzewFrPqzqcAfR3wfZUKA2hxYW6P8wADmiN4FUqaVfXXS8gp": {
+     "t": 1796223450,
+     "signer": "G6kqzJbkvP8eKRR5WfwPbb9UxdCxPMGhsgAfbhJtjCWM",
+     "ins": [
+      "ExecuteTransaction"
+     ],
+     "moved": true,
+     "kind": "execute:transfer"
     }
    }
   },
@@ -7220,5 +7277,5 @@
    }
   }
  },
- "updatedAt": "2026-12-01T21:09:00.611Z"
+ "updatedAt": "2026-12-02T18:03:15.791Z"
 }
