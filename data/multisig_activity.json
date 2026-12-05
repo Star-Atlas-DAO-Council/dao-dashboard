@@ -1,7 +1,7 @@
 {
  "accounts": {
   "D2pEzvQE3Jo6k3H5Cv3uskaUjyQHoFu3hMzpDjHuQ8jj": {
-   "cursor": "44VNCiMb4Z9dio2QLy7c5xAfFX8KFu7TtXwiLEHb2Pcky5yHSecijGAh4m9Hs9gkwy6LGAVBFASnWsniW6rNsJ1a",
+   "cursor": "3CSpPu1xYKwaEnbtzi3gb3t77NZ85DmwC2BRgmQwK8VwgJ1KayiNaY9WCaiLW1AGB7ESE7ZQUsHHVtZ5B2TkRADW",
    "days": {
     "2023-01-09": {
      "tx": 9,
@@ -293,6 +293,14 @@
     },
     "2026-08-12": {
      "tx": 5,
+     "transfer": 1,
+     "members": 0,
+     "other": 0,
+     "proposals": 1,
+     "approvals": 3
+    },
+    "2026-12-05": {
+     "tx": 4,
      "transfer": 1,
      "members": 0,
      "other": 0,
@@ -2172,6 +2180,45 @@
      ],
      "kind": "execute:transfer",
      "moved": true
+    },
+    "4qF6hhqnKSVAENuawQUfQgW74uPrKV1bkC4X5fxXf97xakkdrJQjbeoaoafe9GRyYUuBZmx7qK8GWg7nXWhX3EkD": {
+     "t": 1796438940,
+     "signer": "2VR6As6YWizrJ2fdAzXxuhPHB961oLHnf1eR2TC6VSdi",
+     "ins": [
+      "CreateTransaction",
+      "AddInstruction",
+      "ActivateTransaction",
+      "ApproveTransaction"
+     ],
+     "moved": false,
+     "kind": "propose"
+    },
+    "4VkZtyYNst8YALwWFTbHhpw6yoMPVHyA5ibY8JhQpp3zEdsXBW7VtMiTVK6qNRXFGBBzrb8TC39EqdciKD5Ke5h1": {
+     "t": 1796440659,
+     "signer": "zmNnYKpP24cPt66RsM1ahbyhHh2CyCRXNfewojmLp7y",
+     "ins": [
+      "ApproveTransaction"
+     ],
+     "moved": false,
+     "kind": "approve"
+    },
+    "y9yKoe8D62f2Fjq7SHuNPK3hx82o5Db3U6BSbbfMJzmy7KopRaDK8VRdQKzrBBHrmQhtBHhDEU91QRsQSbFk2nX": {
+     "t": 1796442295,
+     "signer": "5c4Tg6DbYMFttct9KUEu1QdKhEVpdibKuXQcikyK64qd",
+     "ins": [
+      "ApproveTransaction"
+     ],
+     "moved": false,
+     "kind": "approve"
+    },
+    "3CSpPu1xYKwaEnbtzi3gb3t77NZ85DmwC2BRgmQwK8VwgJ1KayiNaY9WCaiLW1AGB7ESE7ZQUsHHVtZ5B2TkRADW": {
+     "t": 1796442321,
+     "signer": "5c4Tg6DbYMFttct9KUEu1QdKhEVpdibKuXQcikyK64qd",
+     "ins": [
+      "ExecuteTransaction"
+     ],
+     "moved": true,
+     "kind": "execute:transfer"
     }
    }
   },
@@ -7277,5 +7324,5 @@
    }
   }
  },
- "updatedAt": "2026-12-04T04:20:15.036Z"
+ "updatedAt": "2026-12-05T11:59:55.783Z"
 }
