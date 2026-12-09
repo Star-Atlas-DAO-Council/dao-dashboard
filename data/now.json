@@ -1,9 +1,9 @@
 {
- "at": "2026-12-08T14:30:23.529Z",
+ "at": "2026-12-09T02:15:50.471Z",
  "balances": {
   "treasury": {
    "SOL": 0.315155307,
-   "ATLAS": 845199719.4839555,
+   "ATLAS": 845515663.2134029,
    "USDC": 209562.550611,
    "POLIS": 1.23550999
   },
@@ -36,6 +36,12 @@
   "CFJSuXoL5Tcj5xMY2UFHyNsxzTTKTj32AWE3ZirTRf7c": {
    "SOL": 0.001,
    "ATLAS": 0,
+   "USDC": 0,
+   "POLIS": 0
+  },
+  "28gMZkE7ZtjNMkVdP48T2hNaabFqwVKe4NceBfnPJNYH": {
+   "SOL": 0.001,
+   "ATLAS": 13143639,
    "USDC": 0,
    "POLIS": 0
   }
