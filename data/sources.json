@@ -2935,6 +2935,13 @@
    "label": "Foundation",
    "confirmed": true,
    "fiscalYear": null
+  },
+  {
+   "signature": "3sJthXP3w7Gd2f9gyWaERm9T6Aw9ifngpDLJqDgNry3dFfKEeKRknyTP2FGXazvRFtbBwyw3YvwWV7w1z1dd7XMS",
+   "recipient": "AGefCMwaVHvn6VhYMcWLLz2JTGa6DkmdpQbkv82eMyuK",
+   "label": "PIP-36",
+   "confirmed": true,
+   "fiscalYear": null
   }
  ],
  "members": [],
@@ -3288,5 +3295,5 @@
    "name": "Fund refills"
   }
  },
- "fetchedAt": "2026-12-09T02:24:42.303Z"
+ "fetchedAt": "2026-12-09T02:39:42.271Z"
 }
