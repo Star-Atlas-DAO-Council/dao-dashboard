@@ -2993,6 +2993,14 @@
    "track": true,
    "note": "",
    "since": "2062-05-05"
+  },
+  {
+   "wallet": "AGefCMwaVHvn6VhYMcWLLz2JTGa6DkmdpQbkv82eMyuK",
+   "name": "Dashboard",
+   "label": "PIP-36",
+   "track": true,
+   "note": "",
+   "since": "2026-11-11"
   }
  ],
  "minutes": [],
@@ -3295,5 +3303,5 @@
    "name": "Fund refills"
   }
  },
- "fetchedAt": "2026-12-09T02:39:42.271Z"
+ "fetchedAt": "2026-12-09T02:49:41.777Z"
 }

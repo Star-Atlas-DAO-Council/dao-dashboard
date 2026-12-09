@@ -27,18 +27,26 @@
   "AUTHSpZXYptT5aj3iDw1PCEAZQHgAGjHWc9KbiWdBwFH": {
    "multisig": false,
    "cursor": "5JTwMAqHvRT6EnzRBJLXk2GQnN6CXhYPB6GDeJ4wMep2TbSwEtw1qnYPsyvh7MNfG9j5oYfDiKciqVpePDhpLwGi",
-   "checkedAt": "2026-12-09T02:40:57.653Z"
+   "checkedAt": "2026-12-09T02:50:33.950Z"
   },
   "NPCxfjPxh6pvRJbGbWZjxfkqWfGBvKkqPbtiJar3mom": {
    "multisig": false,
    "cursor": "56KFw2BkbmXmYgVJmaoj4Gj8cEMX24rxsGzoCo7p8ANpW9skH4uN6goMgJkk9NxBS32iQ75SQGqF2saGs2oZjSTL",
-   "checkedAt": "2026-12-09T02:40:58.314Z"
+   "checkedAt": "2026-12-09T02:50:34.217Z"
   },
   "28gMZkE7ZtjNMkVdP48T2hNaabFqwVKe4NceBfnPJNYH": {
    "multisig": false,
    "cursor": "4Vf6nJVvGd6Ermt6FgomR4bqeoqqsR8yfH25PREXs8z1tvi6LS3FerkJustXi6iVpYGpcM46QatPkM5WotKdzXMU",
-   "checkedAt": "2026-12-09T02:40:58.999Z"
+   "checkedAt": "2026-12-09T02:50:34.506Z"
+  },
+  "AGefCMwaVHvn6VhYMcWLLz2JTGa6DkmdpQbkv82eMyuK": {
+   "multisig": true,
+   "program": "Squads v3",
+   "account": "CmAkKooS4MB9n5yQvSei2pXoq4Enwz6XdzUPDgGMgQPi",
+   "since": 1796223450,
+   "cursor": "4cedcWktxZJZgSR81eRiYPHkjn7hJX8YafposNporzewFrPqzqcAfR3wfZUKA2hxYW6P8wADmiN4FUqaVfXXS8gp",
+   "checkedAt": "2026-12-09T02:50:34.986Z"
   }
  },
- "updatedAt": "2026-12-09T02:40:58.999Z"
+ "updatedAt": "2026-12-09T02:50:34.986Z"
 }
