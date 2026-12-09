@@ -2921,6 +2921,20 @@
    "label": "refund",
    "confirmed": true,
    "fiscalYear": null
+  },
+  {
+   "signature": "odGVK8ep19ux2R4j5Xd5Xw9JG8ELoALmahwsg7zy23BFHybW5hZwjKchu7aUuZpEBNQ8RY9CsU6Fht25yRzUnNr",
+   "recipient": "CkLygqZbFEoGJja39ortnCy4tpANKm282eaHcysVmvxS",
+   "label": "Foundation CEX",
+   "confirmed": true,
+   "fiscalYear": null
+  },
+  {
+   "signature": "pHuQGqFzuFKytHNRdhrosnkmoGXr3ri4ZN7oNsngD5DQfpa8Yf1ch57JYXf7CAhCARBPMC4qYGbhWHj3yttZpwd",
+   "recipient": "B5hX2Aj8FYmdYjXQFVF1jpz7BkrdpLXgSPs92G6DFGjA",
+   "label": "Foundation",
+   "confirmed": true,
+   "fiscalYear": null
   }
  ],
  "members": [],
@@ -3274,5 +3288,5 @@
    "name": "Fund refills"
   }
  },
- "fetchedAt": "2026-12-09T02:19:38.853Z"
+ "fetchedAt": "2026-12-09T02:24:42.303Z"
 }
