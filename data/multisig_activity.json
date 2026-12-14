@@ -1,7 +1,7 @@
 {
  "accounts": {
   "D2pEzvQE3Jo6k3H5Cv3uskaUjyQHoFu3hMzpDjHuQ8jj": {
-   "cursor": "3CSpPu1xYKwaEnbtzi3gb3t77NZ85DmwC2BRgmQwK8VwgJ1KayiNaY9WCaiLW1AGB7ESE7ZQUsHHVtZ5B2TkRADW",
+   "cursor": "4AVfCmGHH38QBwGktqStYaLdXt3EDSAUd3Geue1mqPH1jBBU7tnwvnBgHvAHNV8dNUx6Q82MJeXbRaBVCA1Yd6qZ",
    "days": {
     "2023-01-09": {
      "tx": 9,
@@ -306,6 +306,14 @@
      "other": 0,
      "proposals": 1,
      "approvals": 3
+    },
+    "2026-12-14": {
+     "tx": 8,
+     "transfer": 2,
+     "members": 0,
+     "other": 0,
+     "proposals": 2,
+     "approvals": 6
     }
    },
    "txs": {
@@ -2214,6 +2222,84 @@
     "3CSpPu1xYKwaEnbtzi3gb3t77NZ85DmwC2BRgmQwK8VwgJ1KayiNaY9WCaiLW1AGB7ESE7ZQUsHHVtZ5B2TkRADW": {
      "t": 1796442321,
      "signer": "5c4Tg6DbYMFttct9KUEu1QdKhEVpdibKuXQcikyK64qd",
+     "ins": [
+      "ExecuteTransaction"
+     ],
+     "moved": true,
+     "kind": "execute:transfer"
+    },
+    "25BG17xKLH8KqfznxTvFqkfNmnZ88w2vXmCBsr8S4PA6U894WiYsubczgQsQkqTWUccaK1oeLGsdidm84xvBheW1": {
+     "t": 1797260941,
+     "signer": "HDfEmEpHP4vdBqkrPbG4CnHRhmxizoSRw8byis9wVvW8",
+     "ins": [
+      "CreateTransaction",
+      "AddInstruction",
+      "ActivateTransaction",
+      "ApproveTransaction"
+     ],
+     "moved": false,
+     "kind": "propose"
+    },
+    "4SuyJocAr73kdshUbtpqV2r2upgGK3CENZcc8VgW5TJVZB33wsVBwhuFBBWRdorJ4NMgy9BUQTFuSbYq32RUfRty": {
+     "t": 1797261027,
+     "signer": "HDfEmEpHP4vdBqkrPbG4CnHRhmxizoSRw8byis9wVvW8",
+     "ins": [
+      "CreateTransaction",
+      "AddInstruction",
+      "ActivateTransaction",
+      "ApproveTransaction"
+     ],
+     "moved": false,
+     "kind": "propose"
+    },
+    "3BkzTW2X7UDhawcp14f19QAGzTRjMB4YhZqkC34brzVKJ1YxHAHJLuL6v1MnnuxFJtz2s2i6TsgTPdn6dBppYNVK": {
+     "t": 1797261273,
+     "signer": "zmNnYKpP24cPt66RsM1ahbyhHh2CyCRXNfewojmLp7y",
+     "ins": [
+      "ApproveTransaction"
+     ],
+     "moved": false,
+     "kind": "approve"
+    },
+    "YgknwbFtTUtoZJRPUuau7A8f8aWPR1BvQ4RDckVHSVkvAUKhKKVDNLnHVXfY1MCbf1XXJtwzeKMzZXyZyNXEuWc": {
+     "t": 1797261284,
+     "signer": "zmNnYKpP24cPt66RsM1ahbyhHh2CyCRXNfewojmLp7y",
+     "ins": [
+      "ApproveTransaction"
+     ],
+     "moved": false,
+     "kind": "approve"
+    },
+    "2uz7ufvejqaN6jQskzZKxaeUSCKEzUroFvuV2Fo5HschiaJphEJeG5EGP4FLcDMoF4vGUsRHNiZcWew3dZQGsM5q": {
+     "t": 1797271792,
+     "signer": "2VR6As6YWizrJ2fdAzXxuhPHB961oLHnf1eR2TC6VSdi",
+     "ins": [
+      "ApproveTransaction"
+     ],
+     "moved": false,
+     "kind": "approve"
+    },
+    "4wU1qjjqSWM5L1ofgpwLrCPvDsdCt9yGbnspfCyZmUF1iik3xt6Fjqrtrg25YVgFuWkRhSo2hAqmGonUXVvGoGjk": {
+     "t": 1797271803,
+     "signer": "2VR6As6YWizrJ2fdAzXxuhPHB961oLHnf1eR2TC6VSdi",
+     "ins": [
+      "ExecuteTransaction"
+     ],
+     "moved": true,
+     "kind": "execute:transfer"
+    },
+    "3PwT8gkQXQDC76kqg9byNfiHgNkmeqXmsACnp8DEPSaFtJQeqYDY4sEWZDHxZqqrhurixNaK4DaMv4c6hXJebevK": {
+     "t": 1797271868,
+     "signer": "2VR6As6YWizrJ2fdAzXxuhPHB961oLHnf1eR2TC6VSdi",
+     "ins": [
+      "ApproveTransaction"
+     ],
+     "moved": false,
+     "kind": "approve"
+    },
+    "4AVfCmGHH38QBwGktqStYaLdXt3EDSAUd3Geue1mqPH1jBBU7tnwvnBgHvAHNV8dNUx6Q82MJeXbRaBVCA1Yd6qZ": {
+     "t": 1797271879,
+     "signer": "2VR6As6YWizrJ2fdAzXxuhPHB961oLHnf1eR2TC6VSdi",
      "ins": [
       "ExecuteTransaction"
      ],
@@ -7324,5 +7410,5 @@
    }
   }
  },
- "updatedAt": "2026-12-13T17:47:59.056Z"
+ "updatedAt": "2026-12-14T19:21:00.697Z"
 }
