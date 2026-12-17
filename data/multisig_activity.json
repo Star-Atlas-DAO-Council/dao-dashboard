@@ -1,7 +1,7 @@
 {
  "accounts": {
   "D2pEzvQE3Jo6k3H5Cv3uskaUjyQHoFu3hMzpDjHuQ8jj": {
-   "cursor": "4AVfCmGHH38QBwGktqStYaLdXt3EDSAUd3Geue1mqPH1jBBU7tnwvnBgHvAHNV8dNUx6Q82MJeXbRaBVCA1Yd6qZ",
+   "cursor": "4ygYbhJYmJhBLZXDVjGgw1XsdtWZ978HerC4QgkSyxwDpXmWwX6y6o6CqCtaNbbJixafYhQwmDci33MfzBJFMXYn",
    "days": {
     "2023-01-09": {
      "tx": 9,
@@ -314,6 +314,14 @@
      "other": 0,
      "proposals": 2,
      "approvals": 6
+    },
+    "2026-12-16": {
+     "tx": 4,
+     "transfer": 1,
+     "members": 0,
+     "other": 0,
+     "proposals": 1,
+     "approvals": 3
     }
    },
    "txs": {
@@ -2299,6 +2307,45 @@
     },
     "4AVfCmGHH38QBwGktqStYaLdXt3EDSAUd3Geue1mqPH1jBBU7tnwvnBgHvAHNV8dNUx6Q82MJeXbRaBVCA1Yd6qZ": {
      "t": 1797271879,
+     "signer": "2VR6As6YWizrJ2fdAzXxuhPHB961oLHnf1eR2TC6VSdi",
+     "ins": [
+      "ExecuteTransaction"
+     ],
+     "moved": true,
+     "kind": "execute:transfer"
+    },
+    "N4Qd2QQtUYejoP3WFi2eTF9jRLrKN67Jsx6vA9S4DZsQLKaZKoNHs3kmQtMia8B9s61GCyw7SKnkB8tQB2nYQa7": {
+     "t": 1797436200,
+     "signer": "HDfEmEpHP4vdBqkrPbG4CnHRhmxizoSRw8byis9wVvW8",
+     "ins": [
+      "CreateTransaction",
+      "AddInstruction",
+      "ActivateTransaction",
+      "ApproveTransaction"
+     ],
+     "moved": false,
+     "kind": "propose"
+    },
+    "4JkbtY9nqfkeMMdkP1T7tiP9aaUCLFXkYXxtwNoYCphkQKuniMXeu4UdW7HZFJDsH2pdvsEvSAyPo6RvSfi3qN4c": {
+     "t": 1797437942,
+     "signer": "zmNnYKpP24cPt66RsM1ahbyhHh2CyCRXNfewojmLp7y",
+     "ins": [
+      "ApproveTransaction"
+     ],
+     "moved": false,
+     "kind": "approve"
+    },
+    "3L5s2LmezmwNqiWapKkua6wSUZu5GNs9FSGJdm2m9rMsLFpg8R5UjLCLG7ZKaezvuTtVHB6E3xjNa3yfKZxZkAp6": {
+     "t": 1797442834,
+     "signer": "2VR6As6YWizrJ2fdAzXxuhPHB961oLHnf1eR2TC6VSdi",
+     "ins": [
+      "ApproveTransaction"
+     ],
+     "moved": false,
+     "kind": "approve"
+    },
+    "4ygYbhJYmJhBLZXDVjGgw1XsdtWZ978HerC4QgkSyxwDpXmWwX6y6o6CqCtaNbbJixafYhQwmDci33MfzBJFMXYn": {
+     "t": 1797442873,
      "signer": "2VR6As6YWizrJ2fdAzXxuhPHB961oLHnf1eR2TC6VSdi",
      "ins": [
       "ExecuteTransaction"
@@ -7457,5 +7504,5 @@
    }
   }
  },
- "updatedAt": "2026-12-16T14:26:20.678Z"
+ "updatedAt": "2026-12-17T09:54:40.271Z"
 }
