@@ -1860,7 +1860,60 @@
      "POLIS": 0
     }
    }
+  },
+  "2026-12-22": {
+   "at": 1797934674,
+   "treasury": {
+    "SOL": 0.315156307,
+    "ATLAS": 855197490.8358327,
+    "USDC": 148684.055839,
+    "POLIS": 1.23550999
+   },
+   "fund": {
+    "SOL": 0.021002002,
+    "ATLAS": 268967037,
+    "USDC": 0,
+    "POLIS": 0
+   },
+   "oldTreasury": {
+    "SOL": 0,
+    "ATLAS": 0,
+    "USDC": 0,
+    "POLIS": 0
+   },
+   "tracked": {
+    "2kVfGpfYkWBxqKKB8vFFDKZH6qwZExLYvCpNpUEhRbFd": {
+     "SOL": 0.001,
+     "ATLAS": 3394098,
+     "USDC": 0,
+     "POLIS": 0
+    },
+    "9q3ZZnezQyVXvBKYkKwjxpvVVPp7CFY9VYbaW5gBhX7Y": {
+     "SOL": 0.001000002,
+     "ATLAS": 430162,
+     "USDC": 0,
+     "POLIS": 0
+    },
+    "CFJSuXoL5Tcj5xMY2UFHyNsxzTTKTj32AWE3ZirTRf7c": {
+     "SOL": 0.001,
+     "ATLAS": 0,
+     "USDC": 0,
+     "POLIS": 0
+    },
+    "28gMZkE7ZtjNMkVdP48T2hNaabFqwVKe4NceBfnPJNYH": {
+     "SOL": 0.001,
+     "ATLAS": 13143639,
+     "USDC": 0,
+     "POLIS": 0
+    },
+    "AGefCMwaVHvn6VhYMcWLLz2JTGa6DkmdpQbkv82eMyuK": {
+     "SOL": 0.031,
+     "ATLAS": 0,
+     "USDC": 0,
+     "POLIS": 0
+    }
+   }
   }
  },
- "updatedAt": "2026-12-21T10:39:31.446Z"
+ "updatedAt": "2026-12-22T10:17:54.817Z"
 }
