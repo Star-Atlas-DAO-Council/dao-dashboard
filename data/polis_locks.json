@@ -1,14 +1,14 @@
 {
  "latest": {
-  "at": "2026-12-25T10:38:08.000Z",
-  "accounts": 7595,
+  "at": "2026-12-26T10:04:12.000Z",
+  "accounts": 7596,
   "running": 4982,
-  "expired": 2603,
+  "expired": 2604,
   "empty": 10,
-  "polisRunning": 126805417,
-  "polisExpired": 9463564,
-  "pvp": 785671337,
-  "pvpWeightedDaysLeft": 1503,
+  "polisRunning": 126815697,
+  "polisExpired": 9463683,
+  "pvp": 785177216,
+  "pvpWeightedDaysLeft": 1502,
   "multiplier": 10,
   "maxLockDays": 1825
  },
@@ -608,6 +608,19 @@
    "polisExpired": 9463564,
    "pvp": 785671337,
    "pvpWeightedDaysLeft": 1503,
+   "multiplier": 10,
+   "maxLockDays": 1825
+  },
+  "2026-12-26": {
+   "at": "2026-12-26T10:04:12.000Z",
+   "accounts": 7596,
+   "running": 4982,
+   "expired": 2604,
+   "empty": 10,
+   "polisRunning": 126815697,
+   "polisExpired": 9463683,
+   "pvp": 785177216,
+   "pvpWeightedDaysLeft": 1502,
    "multiplier": 10,
    "maxLockDays": 1825
   }
